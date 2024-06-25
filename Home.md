@@ -1,1 +1,2 @@
-Welcome to the Stable Diffusion Imagebrowser wiki!
+Welcome to the Stable Diffusion Image Browser wiki!
+
