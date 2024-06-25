@@ -13,4 +13,4 @@ By now a file `image_browser.log` will have been created in your extension direc
 
 Please post this log file in your issue.
 
-If you are using Vladmandic's fork: This currently suppresses extension debug. In this case before replicating your issue, head to the Maintenance tab and press `Restart debug`.
+If you are using SD.Next: This currently suppresses extension debug. In this case before replicating your issue, head to the Maintenance tab and press `Restart debug`.
